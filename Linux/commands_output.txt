@@ -1,0 +1,50 @@
+total 56
+drwxr-x--- 8 shivanjal shivanjal 4096 Dec  4 16:00 .
+drwxr-xr-x 3 root      root      4096 Nov 23 12:52 ..
+-rw------- 1 shivanjal shivanjal 3769 Dec  4 15:58 .bash_history
+-rw-r--r-- 1 shivanjal shivanjal  220 Nov 23 12:52 .bash_logout
+-rw-r--r-- 1 shivanjal shivanjal 3771 Nov 23 12:52 .bashrc
+drwxr-x--- 4 shivanjal shivanjal 4096 Nov 23 12:52 .cache
+drwxr-x--- 5 shivanjal shivanjal 4096 Dec  4 13:40 .config
+-rw-r--r-- 1 shivanjal shivanjal  274 Dec  4 13:41 .gitconfig
+drwxr-xr-x 2 shivanjal shivanjal 4096 Nov 23 12:52 .landscape
+-rw------- 1 shivanjal shivanjal   20 Dec  4 13:57 .lesshst
+drwx------ 3 shivanjal shivanjal 4096 Nov 23 12:54 .local
+-rw-rw-r-- 1 shivanjal shivanjal    0 Dec  4 12:33 .motd_shown
+-rw-r--r-- 1 shivanjal shivanjal  807 Nov 23 12:52 .profile
+drwxr-xr-x 8 shivanjal shivanjal 4096 Dec  4 16:00 DeveloperPortfolio
+drwxr-xr-x 4 shivanjal shivanjal 4096 Dec  4 12:45 cse103_lab
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24312 15428 ?        Ss   13:03   0:01 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  13:03   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   13:03   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  13:03   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.2  50648 17652 ?        S<s  13:03   0:00 /usr/lib/systemd/systemd-journald
+systemd+      80  0.0  0.1  22432 14456 ?        Ss   13:03   0:00 /usr/lib/systemd/systemd-resolved
+root          87  0.0  0.1  34824 11996 ?        Ss   13:03   0:03 /usr/lib/systemd/systemd-udevd
+root         149  0.0  0.0   2888  2012 ?        Ss   13:03   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         151  0.0  0.0   4472  3088 ?        Ss   13:03   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         201G  133G   69G  66% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   76K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  540K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             201G  133G   69G  66% /mnt/c
+D:\             274G   35G  240G  13% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           778M   12K  778M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       568Mi       6.6Gi       4.2Mi       651Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
