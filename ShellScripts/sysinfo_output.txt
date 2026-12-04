@@ -1,0 +1,17 @@
+==================================
+SYSTEM INFORMATION REPORT
+Name: Shivanjal Gupta
+Roll Number: 2601420012
+Date: Fri Dec  4 16:44:23 UTC 2026
+==================================
+CPU Information:
+Model name:                              13th Gen Intel(R) Core(TM) i5-13420H
+Core(s) per socket:                      6
+Memory Information:
+Total: 7.6Gi Used: 571Mi
+Top 3 Processes by CPU Usage:
+   3858 head             0.0
+   3857 sort             0.0
+   3856 ps               0.0
+==================================
+Report generated successfully.
